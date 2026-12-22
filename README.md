@@ -56,8 +56,7 @@ CLAUDE.md に書いたルールは「お願い」です。確実に止めたい�
 ## 関連リンク
 
 - 業種ごとのスキル一式と手順書：https://nippe-y0814.com/kit/
-- 無料ツール（CLAUDE.md と許可設定のジェネレーター、日本語のAI臭チェッカーなど）：https://nippe-y0814.com/kit/tools/
-  - 日本語のAI臭チェッカー：https://nippe-y0814.com/kit/tools/ai-shuu/
+- 無料ツール（CLAUDE.md と許可設定のジェネレーター、X の文字数カウンター）：https://nippe-y0814.com/kit/tools/
 - 作った人の記録：X [@ai_keiei_log](https://x.com/ai_keiei_log)
 
 ## ライセンス
