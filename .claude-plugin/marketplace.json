@@ -1,0 +1,27 @@
+{
+  "name": "skills-ja",
+  "owner": { "name": "nishida-s-08", "url": "https://github.com/nishida-s-08" },
+  "metadata": {
+    "description": "Claude Code の日本語スキル。公開前の点検と、店・会社の紹介ページ作り",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "web-check-ja",
+      "description": "AI で作ったアプリの公開前チェック（release-check）、ページの見た目の点検（page-check）、店・会社の紹介ページ作り（shop-page）の3つの日本語スキル",
+      "version": "1.0.0",
+      "author": { "name": "nishida-s-08" },
+      "homepage": "https://nippe-y0814.com/kit/",
+      "repository": "https://github.com/nishida-s-08/claude-code-skills-ja",
+      "license": "MIT",
+      "keywords": ["japanese", "security-review", "landing-page", "release"],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./kits/release-check/.claude/skills/release-check",
+        "./kits/page-check/.claude/skills/page-check",
+        "./kits/shop-page/.claude/skills/shop-page"
+      ]
+    }
+  ]
+}

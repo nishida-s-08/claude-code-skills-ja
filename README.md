@@ -27,7 +27,27 @@ Claude Code に事務作業を手伝ってもらうための、日本語のス�
 
 ## 入れ方
 
-いちばん簡単なのは、スキルごとのフォルダをそのまま使う方法です。
+### コマンドで入れる（release-check・page-check・shop-page の3つ）
+
+この3つは決まったフォルダの形がなくても動くので、プラグインとして入れられます。Claude Code の中で次の1行を打ちます。
+
+```
+/plugin install web-check-ja --marketplace nishida-s-08/claude-code-skills-ja
+```
+
+Claude Code が 2.1.275 より前の場合は、2行に分けます。
+
+```
+/plugin marketplace add nishida-s-08/claude-code-skills-ja
+/plugin install web-check-ja@skills-ja
+```
+
+入れたあとは、自分のアプリやページのフォルダで「公開前チェックをして」「ページの見た目を点検して」のように頼みます。`/web-check-ja:release-check` のように名前で呼ぶこともできます。
+プラグインで入るのはスキルだけです。下の「安全の決まり」にある許可設定（`.claude/settings.json`）は入らないので、必要なら `templates/` から写してください。
+
+### フォルダごと使う（全部のスキル）
+
+事務作業のスキルは、書類を置くフォルダとセットで使います。スキルごとのフォルダをそのまま使うのが簡単です。
 
 1. このリポジトリをダウンロードする（緑の「Code」ボタン →「Download ZIP」、または `git clone`）
 2. 使いたいスキルの `kits/<スキル名>/` の中にある「〜_無料版」フォルダを、パソコンの好きな場所にコピーする
