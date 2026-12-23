@@ -3,6 +3,12 @@
 Claude Code などで作ったアプリやサイトを公開する前に、「漏れる・壊される・二重になる・気づけない・戻せない」所を一覧にするスキルです。コードは書きかえません。
 
 ## 使い方
+スキルだけなら、Claude Code の中で次の1行を打てば入ります（2.1.275 以降。release-check・page-check・shop-page の3つが入ります）。練習用のファイルも使うときは、下の手順でフォルダごとコピーしてください。
+
+```
+/plugin install web-check-ja --marketplace nishida-s-08/claude-code-skills-ja
+```
+
 1. `.claude/skills/release-check/` を、点検したいアプリのフォルダの `.claude/skills/` にコピーする
 2. そのフォルダで `claude` を起動し、「公開前チェックをして」と頼む
 3. `公開前チェック_日付.md` ができる。「先に直す」から順に見て、直すかどうかは自分で決める

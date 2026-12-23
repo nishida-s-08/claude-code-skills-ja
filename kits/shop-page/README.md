@@ -3,6 +3,12 @@
 Claude Code に店や会社の紹介ページを頼むと、どの業種でも似た見た目になりがちです。このスキルは、作る前に「どんな節を、どの順番で、どの長さで並べるか」を決めさせ、作った後に数えて直させます。
 
 ## 使い方
+スキルだけなら、Claude Code の中で次の1行を打てば入ります（2.1.275 以降。release-check・page-check・shop-page の3つが入ります）。練習用のファイルも使うときは、下の手順でフォルダごとコピーしてください。
+
+```
+/plugin install web-check-ja --marketplace nishida-s-08/claude-code-skills-ja
+```
+
 1. `.claude/skills/shop-page/` を、作業するフォルダの `.claude/skills/` にコピーする
 2. 店の資料を1つ置く。営業時間・値段・場所・断っていることを数行書けば足ります
 3. そのフォルダで `claude` を起動し、「資料.md を読んで、この店の紹介ページを index.html に作って」と頼む

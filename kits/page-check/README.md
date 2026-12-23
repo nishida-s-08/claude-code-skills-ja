@@ -3,6 +3,12 @@
 Claude Code などで作った店や会社のページが「どこかで見たような感じ」になっているとき、その原因を数えて、直す所を3つ挙げるスキルです。ページは書きかえません。
 
 ## 使い方
+スキルだけなら、Claude Code の中で次の1行を打てば入ります（2.1.275 以降。release-check・page-check・shop-page の3つが入ります）。練習用のファイルも使うときは、下の手順でフォルダごとコピーしてください。
+
+```
+/plugin install web-check-ja --marketplace nishida-s-08/claude-code-skills-ja
+```
+
 1. `.claude/skills/page-check/` を、ページのあるフォルダの `.claude/skills/` にコピーする
 2. そのフォルダで `claude` を起動し、「ページの見た目を点検して」と頼む
 3. `見た目の点検_日付.md` ができる。直すかどうかは読んで決める
