@@ -21,6 +21,7 @@ Claude Code に事務作業を手伝ってもらうための、日本語のス�
 | [order-check](kits/order-check/) | 飲食店向け。発注表を食材の一覧・業者の締めと休み・在庫に照らし、単位・計算・桁の違いや休みの日の納品を一覧にする |
 | [release-check](kits/release-check/) | AI で作ったアプリの公開前に、漏れる・壊される・二重になる・気づけない・戻せない所を一覧にする。わざと問題を17件入れた練習用アプリつき |
 | [page-check](kits/page-check/) | 店や会社のページが「どこかで見たような見た目」になっている原因を数えて、直す所を3つ挙げる。練習用ページつき |
+| [shop-page](kits/shop-page/) | 店や会社の紹介ページを作る。節の並びと長さを先に決めてから作り、似た見た目になっていないか数えて直す。架空の6業種の資料つき |
 
 ほかに `templates/` に、事務向けの CLAUDE.md のひな形と、`.claude/settings.json` の許可設定の例（事務向け `settings.office.json`・開発向け `settings.dev.json`）を入れています。
 
