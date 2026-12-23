@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>例示ピラティス｜マシンピラティスの少人数スタジオ</title>
+<meta name="description" content="例示ピラティスは、1回4人までのマシンピラティススタジオです。1回50分、駅から徒歩5分。体験レッスン3,300円、入会金なし。">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --surface: #ffffff;
+    --ink: #2f2a26;
+    --muted: #6b625a;
+    --accent: #7a8f7b;
+    --accent-dark: #5d725e;
+    --accent-soft: #e7ede6;
+    --line: #e6dfd5;
+    --warn-bg: #fbf1e8;
+    --warn-line: #e8c9a8;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.02em;
+  }
+  a { color: var(--accent-dark); }
+  img { max-width: 100%; display: block; }
+  .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* ヘッダー */
+  .site-header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .logo { font-weight: 700; font-size: 18px; text-decoration: none; color: var(--ink); letter-spacing: 0.08em; }
+  .site-nav { display: none; gap: 24px; }
+  .site-nav a { text-decoration: none; color: var(--muted); font-size: 14px; }
+  .site-nav a:hover { color: var(--ink); }
+  .header-cta {
+    display: inline-block; padding: 8px 16px; border-radius: 999px;
+    background: var(--accent); color: #fff; text-decoration: none; font-size: 14px; font-weight: 700;
+  }
+  .header-cta:hover { background: var(--accent-dark); }
+
+  /* ヒーロー */
+  .hero { padding: 48px 0 56px; }
+  .hero-grid { display: grid; gap: 32px; align-items: center; }
+  .hero-eyebrow { margin: 0 0 8px; color: var(--accent-dark); font-size: 14px; font-weight: 700; letter-spacing: 0.1em; }
+  .hero h1 { margin: 0 0 16px; font-size: clamp(28px, 7vw, 42px); line-height: 1.4; letter-spacing: 0.04em; }
+  .hero-lead { margin: 0 0 28px; color: var(--muted); }
+  .hero-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .hero-facts li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 14px; font-size: 14px;
+  }
+  /* 写真が入るまでの枠。撮影後は <img> に差し替えてください */
+  .photo-slot {
+    aspect-ratio: 4 / 3; border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--accent-soft), #efe6da);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 13px;
+  }
+
+  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 52px; padding: 12px 24px; border-radius: 999px;
+    font-weight: 700; text-decoration: none; font-size: 16px;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--accent); }
+
+  /* セクション共通 */
+  section { padding: 56px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .section-title { margin: 0 0 8px; font-size: clamp(22px, 5vw, 28px); letter-spacing: 0.06em; }
+  .section-lead { margin: 0 0 28px; color: var(--muted); }
+
+  /* 特長 */
+  .features { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .feature {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px;
+  }
+  .feature-num { color: var(--accent-dark); font-weight: 700; font-size: 14px; letter-spacing: 0.1em; }
+  .feature h3 { margin: 4px 0 8px; font-size: 18px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  /* 料金 */
+  .prices { display: grid; gap: 16px; margin: 0 0 20px; padding: 0; list-style: none; }
+  .price {
+    position: relative;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; text-align: center;
+  }
+  .price.is-featured { border: 2px solid var(--accent); }
+  .price-badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: #fff; font-size: 12px; font-weight: 700;
+    padding: 2px 12px; border-radius: 999px; white-space: nowrap;
+  }
+  .price h3 { margin: 0 0 4px; font-size: 16px; }
+  .price-amount { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: 0.02em; }
+  .price-amount small { font-size: 14px; font-weight: 400; margin-left: 2px; }
+  .price-note { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .notes { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 14px; }
+  .notes li::before { content: "・"; }
+
+  /* 表 */
+  .info-table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+  .info-table th, .info-table td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .info-table tr:last-child th, .info-table tr:last-child td { border-bottom: none; }
+  .info-table th { width: 7.5em; background: #f4efe7; font-weight: 700; font-size: 14px; white-space: nowrap; }
+  .closed { color: #a0533a; font-weight: 700; }
+
+  /* 持ち物・設備 */
+  .two-col { display: grid; gap: 16px; }
+  .box {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
+  }
+  .box h3 { margin: 0 0 12px; font-size: 17px; }
+  .check-list { margin: 0; padding: 0; list-style: none; }
+  .check-list li { padding: 6px 0 6px 28px; position: relative; }
+  .check-list li::before {
+    content: ""; position: absolute; left: 4px; top: 15px;
+    width: 10px; height: 6px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent);
+    transform: rotate(-45deg);
+  }
+  .check-list li.no::before {
+    content: "×"; border: none; transform: none; width: auto; height: auto;
+    top: 6px; left: 3px; color: #a0533a; font-weight: 700;
+  }
+
+  /* 注意 */
+  .caution {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: var(--radius);
+    padding: 24px;
+  }
+  .caution h3 { margin: 0 0 8px; font-size: 17px; }
+  .caution ul { margin: 0 0 8px; padding-left: 1.2em; }
+  .caution p { margin: 0; font-size: 14px; color: var(--muted); }
+
+  /* 予約 */
+  .reserve { background: var(--accent-soft); text-align: center; }
+  .reserve .btn-row { justify-content: center; }
+  .tel-number { font-size: 26px; font-weight: 700; letter-spacing: 0.06em; }
+
+  footer { padding: 32px 0 100px; text-align: center; color: var(--muted); font-size: 13px; }
+
+  /* スマホ下部固定ボタン */
+  .sticky-cta {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    display: flex; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--line);
+  }
+  .sticky-cta .btn { flex: 1; min-height: 48px; padding: 8px 12px; font-size: 15px; }
+
+  @media (min-width: 640px) {
+    .features { grid-template-columns: repeat(3, 1fr); }
+    .prices { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 860px) {
+    .site-nav { display: flex; }
+    .hero { padding: 72px 0 80px; }
+    .hero-grid { grid-template-columns: 1.1fr 1fr; gap: 48px; }
+    .prices { grid-template-columns: repeat(4, 1fr); }
+    section { padding: 72px 0; }
+    .sticky-cta { display: none; }
+    footer { padding-bottom: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top">例示ピラティス</a>
+    <nav class="site-nav" aria-label="ページ内メニュー">
+      <a href="#features">特長</a>
+      <a href="#price">料金</a>
+      <a href="#hours">営業時間</a>
+      <a href="#first">はじめての方へ</a>
+    </nav>
+    <a class="header-cta" href="#reserve">体験予約</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-eyebrow">マシンピラティス・少人数スタジオ</p>
+        <h1>1回4人まで。<br>目の届くレッスンを。</h1>
+        <p class="hero-lead">例示ピラティスは、専用マシンを使う少人数制のピラティススタジオです。インストラクターの目が一人ひとりに届く人数で、1回50分のレッスンを行っています。</p>
+        <ul class="hero-facts">
+          <li>定員4人</li>
+          <li>1回50分</li>
+          <li>駅から徒歩5分</li>
+          <li>入会金なし</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#reserve">体験レッスン 3,300円</a>
+          <a class="btn btn-secondary" href="#price">料金を見る</a>
+        </div>
+      </div>
+      <!-- 写真撮影後、この div を <img src="..." alt="スタジオの様子"> に差し替え -->
+      <div class="photo-slot" role="img" aria-label="スタジオ写真（準備中）">スタジオ写真（準備中）</div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2 class="section-title">例示ピラティスの特長</h2>
+      <p class="section-lead">はじめての方も、続けたい方も、無理なく通えるスタジオです。</p>
+      <ul class="features">
+        <li class="feature">
+          <span class="feature-num">01</span>
+          <h3>1回4人までの少人数</h3>
+          <p>定員は4人。一人ひとりの動きを見ながら進めるので、はじめてでも安心です。</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">02</span>
+          <h3>マシンを使ったレッスン</h3>
+          <p>専用マシンを使い、1回50分でじっくり体を動かします。</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">03</span>
+          <h3>駅から歩いて5分</h3>
+          <p>ビルの3階にあり、エレベーターがあります。仕事帰りや休日にも通いやすい立地です。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="wrap">
+      <h2 class="section-title">料金</h2>
+      <p class="section-lead">入会金はかかりません。</p>
+      <ul class="prices">
+        <li class="price is-featured">
+          <span class="price-badge">はじめての方</span>
+          <h3>体験レッスン</h3>
+          <p class="price-amount">3,300<small>円</small></p>
+          <p class="price-note">50分・1回</p>
+        </li>
+        <li class="price">
+          <h3>月4回</h3>
+          <p class="price-amount">14,300<small>円</small></p>
+          <p class="price-note">1回あたり約3,575円</p>
+        </li>
+        <li class="price">
+          <h3>月8回</h3>
+          <p class="price-amount">25,300<small>円</small></p>
+          <p class="price-note">1回あたり約3,163円</p>
+        </li>
+        <li class="price">
+          <h3>1回券</h3>
+          <p class="price-amount">4,400<small>円</small></p>
+          <p class="price-note">好きなときに1回</p>
+        </li>
+      </ul>
+      <ul class="notes">
+        <li>入会金は不要です。</li>
+        <li>退会のお手続きは、退会したい月の前月15日までにお知らせください。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="wrap">
+      <h2 class="section-title">営業時間・アクセス</h2>
+      <p class="section-lead">火曜日は定休日です。</p>
+      <table class="info-table">
+        <tbody>
+          <tr><th scope="row">平日</th><td>10:00〜21:00</td></tr>
+          <tr><th scope="row">土・日</th><td>9:00〜17:00</td></tr>
+          <tr><th scope="row">定休日</th><td><span class="closed">火曜日</span></td></tr>
+          <tr><th scope="row">レッスン</th><td>1回50分・定員4人</td></tr>
+          <tr><th scope="row">アクセス</th><td>駅から徒歩5分<br>ビル3階（エレベーターあり）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="first">
+    <div class="wrap">
+      <h2 class="section-title">はじめての方へ</h2>
+      <p class="section-lead">持ち物と、スタジオの設備についてご案内します。</p>
+      <div class="two-col">
+        <div class="box">
+          <h3>持ち物</h3>
+          <ul class="check-list">
+            <li>靴下</li>
+            <li>飲み物</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>設備</h3>
+          <ul class="check-list">
+            <li>更衣スペースあり</li>
+            <li class="no">シャワーはありません</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="caution" style="margin-top:16px;">
+        <h3>ご受講いただけない方</h3>
+        <ul>
+          <li>妊娠中の方</li>
+          <li>手術から半年たっていない方</li>
+        </ul>
+        <p>安全のため、上記に当てはまる方はレッスンをお受けいただけません。ご了承ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reserve" class="reserve">
+    <div class="wrap">
+      <h2 class="section-title">ご予約</h2>
+      <p class="section-lead">体験レッスン（3,300円）のご予約は、フォームまたはお電話で受け付けています。</p>
+      <div class="btn-row">
+        <!-- 予約フォームのURLが決まったら href を差し替え -->
+        <a class="btn btn-primary" href="#">予約フォームへ</a>
+        <a class="btn btn-secondary" href="tel:000-0000-0000">電話で予約する</a>
+      </div>
+      <p style="margin:24px 0 0;">お電話</p>
+      <p class="tel-number" style="margin:0;"><a href="tel:000-0000-0000" style="color:inherit;text-decoration:none;">000-0000-0000</a></p>    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0;">© 例示ピラティス</p>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-secondary" href="tel:000-0000-0000">電話する</a>
+  <a class="btn btn-primary" href="#reserve">体験予約</a>
+</div>
+
+</body>
+</html>
