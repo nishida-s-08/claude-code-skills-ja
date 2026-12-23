@@ -19,6 +19,7 @@ Claude Code に事務作業を手伝ってもらうための、日本語のス�
 | [estimate-check](kits/estimate-check/) | 工務店向け。見積の明細を単価表とルールに照らし、計算違い・率の違い・単価の違い・抜けを一覧にして、直した明細の案を作る |
 | [flyer-check](kits/flyer-check/) | 不動産仲介向け。募集図面の文字を物件台帳と図面の決まりに照らし、台帳との違い・必ず載せる項目の抜けを一覧にする |
 | [order-check](kits/order-check/) | 飲食店向け。発注表を食材の一覧・業者の締めと休み・在庫に照らし、単位・計算・桁の違いや休みの日の納品を一覧にする |
+| [release-check](kits/release-check/) | AI で作ったアプリの公開前に、漏れる・壊される・二重になる・気づけない・戻せない所を一覧にする。わざと問題を17件入れた練習用アプリつき |
 
 ほかに `templates/` に、事務向けの CLAUDE.md のひな形と、`.claude/settings.json` の許可設定の例（事務向け `settings.office.json`・開発向け `settings.dev.json`）を入れています。
 
