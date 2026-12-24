@@ -2,7 +2,7 @@
   "name": "skills-ja",
   "owner": { "name": "nishida-s-08", "url": "https://github.com/nishida-s-08" },
   "metadata": {
-    "description": "Claude Code の日本語スキル。公開前の点検と、店・会社の紹介ページ作り",
+    "description": "Claude Code の日本語スキル。公開前の点検、店・会社の紹介ページ作り、3D解説動画作り",
     "version": "1.0.0"
   },
   "plugins": [
@@ -20,6 +20,28 @@
         "./kits/release-check/.claude/skills/release-check",
         "./kits/page-check/.claude/skills/page-check",
         "./kits/shop-page/.claude/skills/shop-page"
+      ]
+    },
+    {
+      "name": "explain-video-ja",
+      "description": "題材を1文渡すと、声と字幕つきの短い3D解説動画（縦・20秒前後）を three.js で作って mp4 に書き出す日本語スキル",
+      "author": {
+        "name": "nishida-s-08"
+      },
+      "homepage": "https://nippe-y0814.com/news/claude-code-3d-video/",
+      "repository": "https://github.com/nishida-s-08/claude-code-skills-ja",
+      "license": "MIT",
+      "keywords": [
+        "japanese",
+        "video",
+        "three.js",
+        "explainer-video",
+        "3d"
+      ],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./kits/explain-video/.claude/skills/explain-video"
       ]
     }
   ]

@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/three/three.module.js"}}</script>
+<script type="module">
+import { createScene } from '/scene.js'
+const { times, frames } = await (await fetch('/times.json')).json()
+const world = createScene(times)
+const out = Object.assign(document.createElement('canvas'), { width: 1080, height: 1920 }), g = out.getContext('2d')
+
+function drawFrame(i) {
+  world.draw(i)
+  g.drawImage(world.canvas, 0, 0)
+  const line = times.find((v) => i / 24 < v.to) ?? times.at(-1) // いまの台詞を字幕に出す
+  g.font = '700 58px "Hiragino Sans"'; g.textAlign = 'center'; g.lineJoin = 'round'
+  const rows = line.text.match(/[^、。]+[、。]*/g).flatMap((p) => p.length > 16 ? [p.slice(0, 16), p.slice(16)] : [p])
+  rows.forEach((row, n) => {
+    const y = 1530 + n * 82
+    g.lineWidth = 14; g.strokeStyle = '#17303b'; g.strokeText(row, 540, y)
+    g.fillStyle = '#fff'; g.fillText(row, 540, y)
+  })
+}
+window.exportFrames = async () => {
+  for (let i = 0; i < frames; i++) {
+    drawFrame(i)
+    const blob = await new Promise((f) => out.toBlob(f, 'image/jpeg', 0.95))
+    await fetch('/frame', { method: 'POST', body: blob })
+  }
+}
+window.ready = true
+</script>

@@ -21,21 +21,30 @@ Claude Code に事務作業を手伝ってもらうための、日本語のス�
 | [order-check](kits/order-check/) | 飲食店向け。発注表を食材の一覧・業者の締めと休み・在庫に照らし、単位・計算・桁の違いや休みの日の納品を一覧にする |
 | [release-check](kits/release-check/) | AI で作ったアプリの公開前に、漏れる・壊される・二重になる・気づけない・戻せない所を一覧にする。わざと問題を17件入れた練習用アプリつき |
 | [page-check](kits/page-check/) | 店や会社のページが「どこかで見たような見た目」になっている原因を数えて、直す所を3つ挙げる。練習用ページつき |
-| [shop-page](kits/shop-page/) | 店や会社の紹介ページを作る。節の並びと長さを先に決めてから作り、似た見た目になっていないか数えて直す。架空の6業種の資料つき |
+| [shop-page](kits/shop-page/) | 店や会社の紹介ページを作る。節の並びと長さを先に決めてから似た見た目になっていないか数えて直す。架空の6業種の資料つき |
+| [explain-video](kits/explain-video/) | 題材を1文渡すと、声と字幕つきの短い3D解説動画（縦・20秒前後）を three.js で作り、mp4 に書き出す |
 
 ほかに `templates/` に、事務向けの CLAUDE.md のひな形と、`.claude/settings.json` の許可設定の例（事務向け `settings.office.json`・開発向け `settings.dev.json`）を入れています。
 
 ## 入れ方
 
-### コマンドで入れる（release-check・page-check・shop-page の3つ）
+### コマンドで入れる（release-check・page-check・shop-page・explain-video の4つ）
 
-この3つは決まったフォルダの形がなくても動くので、プラグインとして入れられます。Claude Code の中で次の1行を打ちます。
+この4つは決まったフォルダの形がなくても動くので、プラグインとして入れられます。Claude Code の中で、使いたいほうの1行を打ちます。
+
+ページとアプリの点検・ページ作り（release-check・page-check・shop-page）：
 
 ```
 /plugin install web-check-ja --marketplace nishida-s-08/claude-code-skills-ja
 ```
 
-Claude Code が 2.1.275 より前の場合は、2行に分けます。
+3D解説動画（explain-video）：
+
+```
+/plugin install explain-video-ja --marketplace nishida-s-08/claude-code-skills-ja
+```
+
+Claude Code が 2.1.275 より前の場合は、2行に分けます（動画は2行目を `explain-video-ja@skills-ja` に）。
 
 ```
 /plugin marketplace add nishida-s-08/claude-code-skills-ja
@@ -67,7 +76,7 @@ Claude Code が 2.1.275 より前の場合は、2行に分けます。
 - **送らない**：メール・SNS・チャットは送らない。作るのは下書きだけ
 - **ネットにつながない**：サイトを見に行かない。`curl` や `WebFetch` などは許可設定で止めている
 - 大きな変更の前に、変更案の一覧を見せて止まる。分からない日付・金額・名前は推測せず「要確認」にする
-- プログラム（python・シェルスクリプト）を作って動かさない。法律・税金・契約の判断はしない
+- プログラム（python・シェルスクリプト）を作って動かさない（動画を作る explain-video だけは別で、`npm install` で部品を取り、three.js のコードを書いて動かします）。法律・税金・契約の判断はしない
 
 CLAUDE.md に書いたルールは「お願い」です。確実に止めたい操作は、`.claude/settings.json` の deny にも書いておくのがおすすめです。
 
@@ -82,6 +91,7 @@ CLAUDE.md に書いたルールは「お願い」です。確実に止めたい�
 - 無料ツール（CLAUDE.md と許可設定のジェネレーター、X の文字数カウンター）：https://nippe-y0814.com/kit/tools/
 - AI で作ったアプリの公開前チェックと修正（有料）：https://nippe-y0814.com/news/ai-app-check/
 - AI で作った店・会社のページの作り直し（有料）：https://nippe-y0814.com/news/page-redo/
+- Claude Code で3D動画を作る方法：https://nippe-y0814.com/news/claude-code-3d-video/?from=github
 - 作った人の記録：X [@ai_keiei_log](https://x.com/ai_keiei_log)
 
 ## ライセンス
