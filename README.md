@@ -24,6 +24,11 @@ Claude Code に事務作業を手伝ってもらうための、日本語のス�
 | [shop-page](kits/shop-page/) | 店や会社の紹介ページを作る。節の並びと長さを先に決めてから似た見た目になっていないか数えて直す。架空の6業種の資料つき |
 | [explain-video](kits/explain-video/) | 題材を1文渡すと、声と字幕つきの短い3D解説動画（縦・20秒前後）を three.js で作り、mp4 に書き出す |
 
+3Dの動画を作るスキルは、ほかに2つあり、別のリポジトリに置いています。
+
+- [cutaway-video](https://github.com/nishida-s-08/cutaway-video/blob/main/README.ja.md)：「ファスナーは、なぜ引くだけで閉まるの？」のような質問から、物を切り開いて中を見せる縦の解説動画を作る
+- [needle-felt](https://github.com/nishida-s-08/needle-felt/blob/main/README.ja.md)：羊毛フェルトの人形をコマ撮りしたような3Dの場面を作り、くり返しの動画か、Webページに置ける3Dにする
+
 ほかに `templates/` に、事務向けの CLAUDE.md のひな形と、`.claude/settings.json` の許可設定の例（事務向け `settings.office.json`・開発向け `settings.dev.json`）を入れています。
 
 ## 入れ方
