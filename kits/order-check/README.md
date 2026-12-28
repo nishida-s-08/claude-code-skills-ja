@@ -22,5 +22,5 @@ Claude Code に「〇日の発注表をチェックして」と頼むと、発�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版は準備中・無料サンプルあり）：https://nippe-y0814.com/kit/inshoku/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

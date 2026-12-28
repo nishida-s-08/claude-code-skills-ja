@@ -21,5 +21,5 @@ Claude Code に「受信箱の価格改定表を読んで、新旧の対照表�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/ec/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

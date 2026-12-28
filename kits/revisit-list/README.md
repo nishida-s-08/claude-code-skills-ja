@@ -21,5 +21,5 @@ Claude Code に「再来店のご案内が必要なお客様を出して」と�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/salon/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

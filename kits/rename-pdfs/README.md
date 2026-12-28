@@ -54,5 +54,5 @@ Claude Code に「受信箱の PDF の名前を付け直して」と頼むと、
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/getsumatsu/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

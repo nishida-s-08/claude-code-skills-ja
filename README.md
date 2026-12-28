@@ -92,8 +92,8 @@ CLAUDE.md に書いたルールは「お願い」です。確実に止めたい�
 
 ## 関連リンク
 
-- 業種ごとのスキル一式と手順書：https://nippe-y0814.com/kit/
-- 無料ツール（CLAUDE.md と許可設定のジェネレーター、X の文字数カウンター）：https://nippe-y0814.com/kit/tools/
+- 業種ごとのスキル一式と手順書（有料）：https://nippe-y0814.com/kit/?from=github
+- 無料ツール（CLAUDE.md と許可設定のジェネレーター、X の文字数カウンター）：https://nippe-y0814.com/kit/tools/?from=github
 - AI で作ったアプリの公開前チェックと修正（有料）：https://nippe-y0814.com/news/ai-app-check/
 - AI で作った店・会社のページの作り直し（有料）：https://nippe-y0814.com/news/page-redo/
 - Claude Code で3D動画を作る方法：https://nippe-y0814.com/news/claude-code-3d-video/?from=github

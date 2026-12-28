@@ -51,5 +51,5 @@ Claude Code に「整理するファイルの名前をそろえて」と頼む�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 事務のスキル7本と練習用データ・手順書のセット（有料版）：https://nippe-y0814.com/kit/starter/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

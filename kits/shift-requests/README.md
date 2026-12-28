@@ -21,5 +21,5 @@ LINE のやりとりを貼ったテキスト）を読んで、人×日の希望�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/shift/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

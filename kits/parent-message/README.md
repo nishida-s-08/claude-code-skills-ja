@@ -20,5 +20,5 @@ Claude Code に「欠席連絡への返信を作って」と頼むと、欠席�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/juku/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

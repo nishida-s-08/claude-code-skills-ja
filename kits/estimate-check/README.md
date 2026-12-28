@@ -22,5 +22,5 @@ Claude Code に「見積をチェックして」と頼むと、見積の明細�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/koumuten/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

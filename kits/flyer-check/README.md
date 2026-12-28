@@ -22,5 +22,5 @@ Claude Code に「〇〇の募集図面をチェックして」と頼むと、�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版は準備中・無料サンプルあり）：https://nippe-y0814.com/kit/fudosan/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)

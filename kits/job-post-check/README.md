@@ -21,5 +21,5 @@ Claude Code に「求人票をチェックして」と頼むと、求人票の�
 
 
 ## 関連
-- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/
+- 同じ業種のスキル一式と手順書（有料版）：https://nippe-y0814.com/kit/saiyou/?from=github
 - このリポジトリの全体の説明：[README](../../README.md)
